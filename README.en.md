@@ -1,6 +1,6 @@
 # GlobeCom Paper Starter
 
-[English](README.en.md) | [简体中文](README.zh-CN.md)
+English | [简体中文](README.md)
 
 This repository is a generic LaTeX starter for IEEE GLOBECOM-style conference papers.
 It is built on the standard `IEEEtran` conference class and keeps the tracked content neutral, reusable, and safe for public sharing.
