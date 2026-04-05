@@ -1,0 +1,64 @@
+\section{Proposed Method}
+\label{sec:method}
+
+\subsection{Overview}
+
+As shown in Fig.~\ref{fig:method_overview}, the proposed method separates [shared component] from [adaptive component]. This subsection should explain the overall pipeline before introducing individual modules.
+
+\begin{figure*}[!t]
+	\centering
+	\fbox{\parbox[c][4.0cm][c]{0.92\textwidth}{\centering Replace with your full pipeline figure.}}
+	\caption{Overview of the proposed method. Replace this placeholder with the actual method pipeline.}
+	\label{fig:method_overview}
+\end{figure*}
+
+Use this overview paragraph to answer three questions clearly:
+\begin{itemize}
+	\item What information is shared across samples, conditions, or inputs?
+	\item What components adapt to the query or context?
+	\item How are the final outputs produced or inferred?
+\end{itemize}
+
+\subsection{[Core Representation Module]}
+
+Define the key representation used by your method. A generic form is
+\begin{equation}
+	\mathcal{R}_{i} =
+	\left(\boldsymbol{\mu}_{i}, \mathbf{\Sigma}_{i}, a_{i}, \mathbf{c}_{i}, \mathbf{z}_{i}\right),
+	\label{eq:representation}
+\end{equation}
+where each term should be replaced with the actual variables in your model. Refer back to Eq.~\eqref{eq:representation} whenever you explain what is learned and what remains fixed.
+
+\subsection{[Key Modulation or Interaction Module]}
+
+If your method contains a condition-dependent module, define it explicitly:
+\begin{equation}
+	\mathbf{m}_{i} = \Psi\left(\mathbf{e}_{\mathrm{query}}, \mathbf{e}_{i}, \mathbf{e}_{\mathrm{cond}}, \mathbf{z}_{i}\right),
+	\label{eq:modulation}
+\end{equation}
+where $\Psi(\cdot)$ denotes the main interaction or modulation network.
+
+The updated attributes can then be written as
+\begin{equation}
+	\tilde{a}_{i} = a_{i} \cdot s_{i},
+	\label{eq:attribute_update}
+\end{equation}
+\begin{equation}
+	\tilde{\mathbf{c}}_{i} = \mathbf{c}_{i} \odot \mathbf{s}_{i} + \mathbf{b}_{i},
+	\label{eq:feature_update}
+\end{equation}
+where Eqs.~\eqref{eq:attribute_update} and~\eqref{eq:feature_update} are placeholders for your actual update rules.
+
+\subsection{[Projection, Rendering, or Inference Module]}
+
+This subsection should explain how the modulated representation produces the final output. If there is a task-specific projection rule, define it here rather than hiding it in implementation details.
+
+\begin{equation}
+	\mathcal{L}
+	=
+	(1-\lambda)\mathcal{L}_{1}
+	+
+	\lambda\mathcal{L}_{\mathrm{aux}},
+	\label{eq:loss}
+\end{equation}
+where Eq.~\eqref{eq:loss} is a placeholder for the final optimization objective. If needed, split this subsection into training, inference, and complexity analysis.

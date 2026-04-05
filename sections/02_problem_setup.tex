@@ -1,0 +1,50 @@
+\section{Problem Setup and Background}
+\label{sec:problem_setup}
+
+This section defines the target task, introduces the notation, and summarizes the minimum background needed by the proposed method.
+
+\subsection{Problem Formulation}
+
+Let $\mathbf{x} \in \mathbb{R}^{d}$ denote the input state and let $\mathbf{Y}(\mathbf{x})$ denote the target output. Given a training set
+\begin{equation}
+	\mathcal{D}=\left\{\left(\mathbf{x}^{(n)}, \mathbf{Y}^{(n)}\right)\right\}_{n=1}^{M},
+	\label{eq:dataset}
+\end{equation}
+our goal is to learn a model $\mathcal{F}_{\Theta}$ such that
+\begin{equation}
+	\hat{\mathbf{Y}}=\mathcal{F}_{\Theta}(\mathbf{x}),
+	\label{eq:task_mapping}
+\end{equation}
+where Eq.~\eqref{eq:task_mapping} defines the main prediction task used throughout this paper.
+
+The model parameters are optimized by minimizing the training loss
+\begin{equation}
+	\min_{\Theta}\sum_{n=1}^{M}\mathcal{L}\!\left(\mathcal{F}_{\Theta}\!\left(\mathbf{x}^{(n)}\right), \mathbf{Y}^{(n)}\right),
+	\label{eq:training_objective}
+\end{equation}
+where $\mathcal{L}(\cdot,\cdot)$ should be replaced with the loss function used in your implementation.
+
+\begin{figure}[t]
+	\centering
+	\fbox{\parbox[c][3.0cm][c]{0.9\linewidth}{\centering Replace with a task overview, system diagram, or data-generation illustration.}}
+	\caption{Example setup illustration. Replace this box with your actual figure.}
+	\label{fig:system_overview}
+\end{figure}
+
+Fig.~\ref{fig:system_overview} is a placeholder for the setup description. Use it to define the data source, experimental setting, or core workflow when that context is needed before the method section.
+
+\subsection{Physical or Modeling Background}
+
+Summarize only the background that is directly reused later. This may include notation, assumptions, constraints, or a compact theoretical definition that the method section depends on.
+
+\begin{equation}
+	\mathcal{G}(\mathbf{u}) =
+	\exp\!\left(-\frac{1}{2}(\mathbf{u}-\boldsymbol{\mu})^{T}\mathbf{\Sigma}^{-1}(\mathbf{u}-\boldsymbol{\mu})\right),
+	\label{eq:gaussian_example}
+\end{equation}
+
+Eq.~\eqref{eq:gaussian_example} is an example placeholder equation. Replace it with the core prior, model, or representation definition needed for your paper.
+
+\subsection{Preliminaries}
+
+Keep only the preliminaries that are directly reused in the proposed method. Define notation here so that the next section can focus on the new contribution rather than re-explaining standard material.
