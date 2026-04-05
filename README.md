@@ -5,8 +5,6 @@
 这是一个面向 IEEE GLOBECOM 风格会议论文的通用 LaTeX 起步模板。
 它基于标准 `IEEEtran` conference 文档类构建，保留了公开仓库友好的中性占位内容，便于你快速替换成自己的论文。
 
-建议仓库名：`ieee-globecom-paper-starter`
-
 ### 文件结构
 
 - `main.tex`：主入口
@@ -61,8 +59,6 @@ pdflatex -interaction=nonstopmode main.tex
 
 This repository is a generic LaTeX starter for IEEE GLOBECOM-style conference papers.
 It is built on the standard `IEEEtran` conference class and keeps the tracked content neutral, reusable, and safe for public sharing.
-
-Suggested repository name: `ieee-globecom-paper-starter`
 
 ### Layout
 
