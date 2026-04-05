@@ -26,6 +26,12 @@ Thumbs.db
 .vscode/
 
 # Legacy local files kept out of the public template
+sections/01_introduction.tex
+sections/02_problem_setup.tex
 sections/02_system_model_preliminaries.tex
+sections/03_framework.tex
+sections/03_method.tex
 sections/03_wfgs_framework.tex
+sections/04_results.tex
 sections/04_numerical_results.tex
+sections/05_conclusion.tex

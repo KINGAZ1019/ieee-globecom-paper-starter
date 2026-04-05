@@ -2,7 +2,6 @@
 \IEEEoverridecommandlockouts
 % Keep the line above only when a funding footnote is needed.
 
-\usepackage{cite}
 \usepackage{amsmath,amssymb,amsfonts}
 \usepackage{algorithmic}
 \usepackage{graphicx}
@@ -19,9 +18,6 @@
 \setlength{\abovecaptionskip}{3pt}
 \setlength{\belowcaptionskip}{0pt}
 
-\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
-    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
-
 \begin{document}
 
 \title{[Your Paper Title]}
@@ -32,15 +28,16 @@
 \maketitle
 
 \input{sections/00_abstract}
-\input{sections/01_introduction}
-\input{sections/02_problem_setup}
-\input{sections/03_method}
-\input{sections/04_results}
-\input{sections/05_conclusion}
+\input{sections/01_section_one}
+\input{sections/02_section_two}
+\input{sections/03_section_three}
+\input{sections/04_section_four}
+\input{sections/05_section_five}
 % \input{sections/06_acknowledgment}
 
 \balance
-\bibliographystyle{IEEEtran}
-\bibliography{references}
+% Uncomment the following lines only when you decide to add references.
+% \bibliographystyle{IEEEtran}
+% \bibliography{references}
 
 \end{document}
