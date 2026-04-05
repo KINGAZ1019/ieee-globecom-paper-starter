@@ -1,5 +1,15 @@
 # GlobeCom Paper Starter
 
+Select a README language:
+
+- [English](README.en.md)
+- [简体中文](README.zh-CN.md)
+
+This repository provides a generic IEEE GLOBECOM-style LaTeX starter.
+GitHub only auto-displays one root `README.md`, so the full documentation is split into separate language files.
+
+<!--
+
 ## 中文
 
 这是一个面向 IEEE GLOBECOM 风格会议论文的通用 LaTeX 起步模板。
@@ -54,7 +64,9 @@ bibtex main
 pdflatex -interaction=nonstopmode main.tex
 pdflatex -interaction=nonstopmode main.tex
 ```
+-->
 
+<!--
 ## English
 
 This repository is a generic LaTeX starter for IEEE GLOBECOM-style conference papers.
@@ -109,3 +121,4 @@ bibtex main
 pdflatex -interaction=nonstopmode main.tex
 pdflatex -interaction=nonstopmode main.tex
 ```
+-->
